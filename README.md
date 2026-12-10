@@ -1,6 +1,6 @@
 # Ice Accretion on Aircraft Wings (MATLAB model)
 
-MECH 453 Heat Transfer, bonus project: the MATLAB model (Deliverable 1).
+MECH 452/453 Heat Transfer
 
 ## Files
 
